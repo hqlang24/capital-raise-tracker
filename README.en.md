@@ -1,4 +1,4 @@
-# Advisory Deal Desk (Demo)
+# Capital Raise Tracker (Demo)
 
 [中文](README.md) | English
 
@@ -12,7 +12,7 @@ A deal management system for corporate advisory teams running private capital ra
 
 ![Demo](videos/demo-en.gif)
 
-For a sharper picture, [download the MP4](https://github.com/hqlang24/fa-progress-system/raw/main/videos/demo-en.mp4).
+For a sharper picture, [download the MP4](https://github.com/hqlang24/capital-raise-tracker/raw/main/videos/demo-en.mp4).
 
 ## My role
 

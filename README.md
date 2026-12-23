@@ -12,7 +12,7 @@
 
 ![演示视频](videos/demo-zh.gif)
 
-需要更清晰的画面，可以[下载高清版 MP4](https://github.com/hqlang24/fa-progress-system/raw/main/videos/demo-zh.mp4)。
+需要更清晰的画面，可以[下载高清版 MP4](https://github.com/hqlang24/capital-raise-tracker/raw/main/videos/demo-zh.mp4)。
 
 ## 我的角色
 
