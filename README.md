@@ -8,7 +8,11 @@
 
 ![工作台](screenshots/dashboard.png)
 
-**演示视频**：[观看约 70 秒的操作演示](videos/demo-zh.mp4)，从工作台、项目详情、机构清单看到路演撞期提醒和行业周报。画面内均为虚构数据。
+**演示视频**（约 70 秒，打开页面自动播放）：从工作台、项目详情、机构清单看到路演撞期提醒和行业周报。画面内均为虚构数据。
+
+![演示视频](videos/demo-zh.gif)
+
+需要更清晰的画面，可以[下载高清版 MP4](https://github.com/hqlang24/fa-progress-system/raw/main/videos/demo-zh.mp4)。
 
 ## 我的角色
 

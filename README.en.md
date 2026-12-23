@@ -8,7 +8,11 @@ A deal management system for corporate advisory teams running private capital ra
 
 ![Dashboard](screenshots/en/dashboard.png)
 
-**Demo video:** [watch a walkthrough of about 70 seconds](videos/demo-en.mp4). It goes from the dashboard, a deal page and its investor list to the scheduling clash alert and the sector weekly. All data shown is fictional.
+**Demo** (about 70 seconds, plays automatically): from the dashboard, a deal page and its investor list to the scheduling clash alert and the sector weekly. All data shown is fictional.
+
+![Demo](videos/demo-en.gif)
+
+For a sharper picture, [download the MP4](https://github.com/hqlang24/fa-progress-system/raw/main/videos/demo-en.mp4).
 
 ## My role
 
