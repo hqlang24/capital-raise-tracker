@@ -8,6 +8,8 @@ A deal management system for corporate advisory teams running private capital ra
 
 ![Dashboard](screenshots/en/dashboard.png)
 
+**Demo video:** [watch a walkthrough of about 70 seconds](videos/demo-en.mp4). It goes from the dashboard, a deal page and its investor list to the scheduling clash alert and the sector weekly. All data shown is fictional.
+
 ## My role
 
 I built this product on my own. I identified the problems at work, mapped the business process, and then handled product design, development, launch and ongoing maintenance.
@@ -18,7 +20,7 @@ Each problem I saw led to a specific part of the system:
 |---|---|
 | The process was complex, and nobody could easily see where a deal stood | A 12-stage process in which every stage has an owner, a deadline and completion criteria. The deal page shows the current stage and the next step |
 | Information was scattered across an online document, which made teamwork hard | Deals, investors, meetings, tasks and documents sit in one system and link to each other. Each person sees the deals they work on |
-| Meetings clashed | A deal team's meetings go into one roadshow calendar that can be filtered by investor, so people can check what is booked before scheduling |
+| Meetings clashed | Meetings go into one roadshow calendar. Adding a meeting checks for two kinds of clash: the investor already has a meeting within 7 days either side, or an attendee is in another meeting at the same time |
 | Information was lost when someone left | Contacts, follow-up notes, meeting minutes and documents belong to the deal or the investor, not to an individual. Once the deal team is updated, the new member can see the earlier records. A reason is required whenever the team stops pursuing an investor |
 | Senior staff needed to review key decisions | An approval centre. Launching a deal before its documents are complete, or dropping a deal, requires a written reason and an administrator's approval. Turning down an early launch must also be explained |
 
@@ -71,9 +73,18 @@ Filter and sort by stage, sector, team member and priority. Deals that are on ho
 
 ### Roadshow calendar
 
-Meetings appear by day, week, month or list, and can be filtered by investor and deal, so people can check what is already booked with an investor across the deals they work on before adding another meeting. There is no automatic clash alert yet.
+Meetings appear by day, week, month or list and can be filtered by investor and deal.
 
 ![Roadshow calendar](screenshots/en/roadshows.png)
+
+**Scheduling clash alert:** as someone fills in a meeting, the system checks every deal, shows any clash in the form, and asks for confirmation before saving. It looks for two things:
+
+- The same investor already has a meeting within 7 days either side.
+- An attendee has another meeting at the same time.
+
+If the clashing meeting belongs to a deal the person cannot open, they see only the time and who booked it, never the deal name. That avoids double booking without exposing other deals. I added this feature while preparing the demo version.
+
+![Scheduling clash alert](screenshots/en/clash.png)
 
 ### Added later
 
