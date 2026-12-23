@@ -4,6 +4,18 @@
 
 A deal management system for corporate advisory teams running private capital raisings. It tracks each deal from origination through launch, investor marketing and completion, together with the follow-up status of every investor.
 
+## Try it
+
+**[Open the live demo](https://capital-raise-tracker-app.vercel.app/login?lang=en)** and select "Enter the demo". No sign-up is needed. You can switch between English and Chinese at the bottom right.
+
+Three things to try:
+
+1. In Roadshow Calendar, add a meeting and choose Riverside Industrial Fund as the investor to see the clash alert.
+2. In All Deals, open BlueSpike Bio to see the 12-stage process, investor list and documents.
+3. In Investor Matching, see how deals and investors are paired.
+
+All data is fictional, shared by every visitor and restored once a day, so please do not enter real information. File upload, file download and AI generation are not available in the live demo.
+
 > This repository presents the product and does not include source code. All companies, investors, people and amounts in the screenshots are fictional. If you would like to see the code, email me at [hqlang242023@gmail.com](mailto:hqlang242023@gmail.com) and I will arrange access.
 
 ![Dashboard](screenshots/en/dashboard.png)
@@ -112,4 +124,4 @@ The system also includes an investor database, document tracking, a task centre 
 
 ## Tech stack
 
-Next.js (App Router), TypeScript, Tailwind CSS, Prisma, MySQL, Tencent Cloud COS and the DeepSeek API. The demo uses SQLite, so no separate database is needed.
+Next.js (App Router), TypeScript, Tailwind CSS, Prisma, MySQL, Tencent Cloud COS and the DeepSeek API. The live demo runs on Vercel with a Neon Postgres database.

@@ -4,6 +4,18 @@
 
 给财务顾问（FA）团队用的内部系统：把项目从录入、立项、路演到交割的进度，以及每家投资机构的跟进情况，放在同一个地方管理。
 
+## 直接试用
+
+**[打开在线演示](https://capital-raise-tracker-app.vercel.app/login)**，点“进入演示”就能操作，不用注册。右下角可以切换中文和英文。
+
+可以先试这三件事：
+
+1. 在“路演日历”新增一场会议，机构选“临江产业基金”，看看撞期提醒。
+2. 打开“全部项目”里的“蓝穗生物”，查看 12 步流程、机构清单和材料。
+3. 在“智能匹配”里看项目和机构如何配对。
+
+数据全部虚构，所有访客共用，每天自动恢复一次，请不要填写真实信息。在线演示不支持上传、下载文件和 AI 生成。如果在中国大陆打不开，可以看下面的视频。
+
 > 本仓库只展示产品，不含源码。截图里的公司、机构、人物和金额全部虚构。想看代码可以发邮件到 [hqlang242023@gmail.com](mailto:hqlang242023@gmail.com)，我会单独开通访问权限。
 
 ![工作台](screenshots/dashboard.png)
@@ -111,4 +123,4 @@
 
 ## 技术栈
 
-Next.js（App Router）、TypeScript、Tailwind CSS、Prisma、MySQL、腾讯云 COS、DeepSeek API。演示版把数据库换成了 SQLite，不需要另装数据库。
+Next.js（App Router）、TypeScript、Tailwind CSS、Prisma、MySQL、腾讯云 COS、DeepSeek API。在线演示部署在 Vercel，数据库换成了 Neon Postgres。
