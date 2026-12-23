@@ -6,7 +6,11 @@ A deal management system for corporate advisory teams running private capital ra
 
 ## Try it
 
-**[Open the live demo](https://capital-raise-tracker-app.vercel.app/login?lang=en)** and select "Enter the demo". No sign-up is needed. You can switch between English and Chinese at the bottom right.
+**[Open the demo](https://hqlang24.github.io/capital-raise-tracker/?lang=en)**. No sign-up or login is needed. You can switch between English and Chinese at the bottom right.
+
+It is a single HTML file with the data built in. Your changes are saved in your own browser only, and "Restore data" at the bottom right undoes them. File upload, download and AI generation need a server, so they are not available in this version. You can also download it from its [file page](https://github.com/hqlang24/capital-raise-tracker/blob/main/index.html) and open it without an internet connection.
+
+There is also a [version with a server and database](https://capital-raise-tracker-app.vercel.app/login?lang=en). Select "Enter the demo" to start. Its data is shared by every visitor and restored once a day.
 
 Three things to try:
 
@@ -14,9 +18,9 @@ Three things to try:
 2. In All Deals, open BlueSpike Bio to see the 12-stage process, investor list and documents.
 3. In Investor Matching, see how deals and investors are paired.
 
-All data is fictional, shared by every visitor and restored once a day, so please do not enter real information. File upload, file download and AI generation are not available in the live demo.
+All data is fictional. Please do not enter real information.
 
-> This repository presents the product and does not include source code. All companies, investors, people and amounts in the screenshots are fictional. If you would like to see the code, email me at [hqlang242023@gmail.com](mailto:hqlang242023@gmail.com) and I will arrange access.
+> This repository presents the product and does not include source code (index.html is a compiled file). All companies, investors, people and amounts in the screenshots are fictional. If you would like to see the code, email me at [hqlang242023@gmail.com](mailto:hqlang242023@gmail.com) and I will arrange access.
 
 ![Dashboard](screenshots/en/dashboard.png)
 
